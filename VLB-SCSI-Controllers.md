@@ -13,3 +13,4 @@
 
 * Tekram DC-880
 
+* DTC 3274VL
