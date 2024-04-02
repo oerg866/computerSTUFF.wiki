@@ -6,7 +6,7 @@
 
 # Signals
 
-![image](https://github.com/oerg866/computerSTUFF/assets/1124157/77235b28-57eb-4ef2-825b-f7b2050f2f26)
+![image](https://github.com/oerg866/computerSTUFF/assets/1124157/77235b28-57eb-4ef2-825b-f7b2050f2f26) *Diagram by SGS-THOMSON*
 
 These signals must be connected properly:
 
