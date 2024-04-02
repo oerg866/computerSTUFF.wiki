@@ -1,5 +1,11 @@
 # Symphony Labs Wagner
 
+## Colaborators
+
+Eric Voirin (oerg866), Tiseno100
+
+## Chipset Description
+
 The Symphony Labs Wagner is a VESA Local Bus chipset for 486 CPUs.
 
 It supports L1 WB/WT modes.
