@@ -10,24 +10,24 @@
 
 These signals must be connected properly:
 
-* WB/WT# (B13): High level at boot puts L1 cache in WB mode.
+* **WB/WT# (B13)**: High level at boot puts L1 cache in WB mode.
 
   Connect to VCC for WB if you can't find this jumper.
 
-* HITM# (A12): CPU output to signal that a modified line has been hit.
+* **HITM# (A12):** CPU output to signal that a modified line has been hit.
 
   This might have **2 (two) jumpers**!
 
   * To the chipset's HITM# input
   * To the WBACK signal on the VESA Local Bus connector (important, else there will be invalid data on every cache miss!)
 
-* INV (A10): CPU input to invalidate a cache line.
+* **INV (A10)**: CPU input to invalidate a cache line.
 
   * Jumper to connect it to INV output of the chipset.
 
-* CACHE# (B12): CPU output to indicate cacheability of the bus cycle.
+* **CACHE# (B12)**: CPU output to indicate cacheability of the bus cycle.
 
-  * Jan writes: 
+  * Jan Steunebrink writes: 
 
     > If there is a jumper for this signal, it will connect to the CACHE# input of the chipset, but there are WB chipsets that don't use this signal.
 
