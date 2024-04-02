@@ -19,7 +19,7 @@ These signals must be connected properly:
   This might have **2 (two) jumpers**!
 
   * To the chipset's HITM# input
-  * To the WBACK signal on the VESA Local Bus connector (important, else there will be invalid data on every cache miss!)
+  * To the WBACK signal on the VESA Local Bus connector
 
 * **INV (A10)**: CPU input to invalidate a cache line.
 
