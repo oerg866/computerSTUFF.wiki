@@ -1,6 +1,6 @@
 # Symphony Labs Wagner
 
-## Colaborators
+## Collaborators
 
 Eric Voirin (oerg866), Tiseno100
 
